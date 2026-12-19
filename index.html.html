@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ValimTech | Manutenção de computadores, notebooks e impressoras em Dourados/MS</title>
+<meta name="description" content="ValimTech em Dourados/MS: manutenção de computadores, notebooks e impressoras, upgrades, diagnóstico e montagem de computadores. Peça orçamento pelo WhatsApp.">
+<meta name="theme-color" content="#030b3d">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="ValimTech | Manutenção de computadores, notebooks e impressoras em Dourados/MS">
+<meta property="og:description" content="Diagnóstico antes de trocar peça e orçamento aprovado por você antes do serviço. Chame no WhatsApp.">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "ValimTech",
+  "description": "Assistência e loja de informática em Dourados/MS.",
+  "telephone": "+55-67-99983-3238",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Dourados",
+    "addressRegion": "MS",
+    "addressCountry": "BR"
+  },
+  "areaServed": { "@type": "City", "name": "Dourados" },
+  "sameAs": ["https://www.instagram.com/valimtech"],
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Serviços",
+    "itemListElement": [
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Manutenção de computadores" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Manutenção de notebooks" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Manutenção de impressoras" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Upgrades e diagnóstico" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Montagem de computadores" } }
+    ]
+  }
+}
+</script>
+
+<style>
+:root{--navy:#030b3d;--navy-2:#071a78;--blue:#0a3fd6;--glow:#2f9bff;--blue-light:#e8eefc;--ink:#0b1230;--muted:#3d4766;--line:#cfd8f3;--r:14px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:64px;-webkit-text-size-adjust:100%}
+body{margin:0;font:1.0625rem/1.6 "Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;color:var(--ink);background:#fff;padding-bottom:84px}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--blue)}
+:focus-visible{outline:3px solid #ffb800;outline-offset:3px}
+.wrap{width:min(100% - 2.5rem,1040px);margin-inline:auto}
+h1,h2,h3{line-height:1.15;margin:0}
+h2{font-size:clamp(1.6rem,5vw,2.2rem);color:var(--navy);margin-bottom:.5rem}
+.lead{color:var(--muted);margin:0 0 1.75rem;max-width:60ch}
+section{padding:3.5rem 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;min-height:56px;padding:.9rem 1.6rem;border-radius:999px;font-weight:800;font-size:1.125rem;text-decoration:none;text-align:center;background:#fff;color:var(--navy);transition:transform .2s,background .2s}
+.btn svg{width:24px;height:24px;fill:currentColor;flex:none}
+.btn:hover{background:var(--blue-light);transform:translateY(-2px)}
+.btn--blue{background:var(--blue);color:#fff}
+.btn--blue:hover{background:#0832b0}
+.pulse{animation:pulse 2.6s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(47,155,255,.6)}70%{box-shadow:0 0 0 18px rgba(47,155,255,0)}100%{box-shadow:0 0 0 0 rgba(47,155,255,0)}}
+.ic{width:30px;height:30px}
+
+/* Menu */
+.nav{position:sticky;top:0;z-index:30;background:rgba(3,11,61,.92);backdrop-filter:blur(8px);border-bottom:1px solid rgba(80,130,255,.35)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;min-height:56px;gap:1rem}
+.brand{font-weight:800;color:#fff;margin:0;font-size:1.15rem}
+.nav ul{display:none;list-style:none;margin:0;padding:0;gap:1.5rem}
+.nav a{color:#dbe4ff;text-decoration:none;font-weight:600}
+.nav ul a:hover{color:#fff}
+
+/* Topo */
+.hero{position:relative;overflow:hidden;color:#fff;padding:2.5rem 0 3.5rem;background:radial-gradient(900px 500px at 85% 10%,rgba(20,90,255,.55),transparent 60%),linear-gradient(160deg,var(--navy) 30%,var(--navy-2))}
+.hero::before{content:"";position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='100'%3E%3Cpath d='M28 66L0 50V16L28 0l28 16v34zM28 100L0 84V66m56 0v18l-28 16' fill='none' stroke='%232f66ff' stroke-opacity='.28'/%3E%3C/svg%3E");animation:drift 40s linear infinite;-webkit-mask-image:linear-gradient(120deg,transparent 10%,#000 80%);mask-image:linear-gradient(120deg,transparent 10%,#000 80%)}
+@keyframes drift{to{background-position:56px 100px}}
+.beam{position:absolute;height:3px;width:60%;background:linear-gradient(90deg,transparent,var(--glow),transparent);transform:rotate(-45deg);opacity:.7;filter:drop-shadow(0 0 6px var(--glow));animation:beam 6s ease-in-out infinite}
+.beam.a{left:-15%;top:30%}
+.beam.b{right:-20%;bottom:22%;animation-delay:-3s}
+@keyframes beam{50%{opacity:.15;transform:rotate(-45deg) translateX(40px)}}
+.hero-grid{position:relative;display:grid;gap:2rem}
+.hero h1{font-size:clamp(2rem,8vw,3.1rem);font-weight:800;letter-spacing:-.01em}
+.hero p{font-size:1.15rem;margin:1rem 0 1.75rem;max-width:34ch;color:#dbe4ff}
+.hero .btn{width:100%}
+.hero-logo{border-radius:var(--r);box-shadow:0 0 0 1px rgba(120,160,255,.4),0 0 60px rgba(47,155,255,.35);animation:float 7s ease-in-out infinite}
+@keyframes float{50%{translate:0 -10px}}
+
+/* Faixa de confiança */
+.trust{background:var(--navy);border-top:1px solid rgba(80,130,255,.35);padding:1.1rem 0}
+.trust ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:.6rem 1rem;color:#dbe4ff;font-weight:600;font-size:.98rem}
+.trust li::before{content:"\2713";color:var(--glow);font-weight:800;margin-right:.5rem}
+
+/* Serviços */
+.cards{display:grid;gap:1rem;list-style:none;padding:0;margin:0}
+.card{border:2px solid var(--line);border-radius:var(--r);padding:1.25rem;display:grid;grid-template-columns:auto 1fr;gap:0 1rem;transition:transform .25s,box-shadow .25s,border-color .25s}
+.card:hover{transform:translateY(-4px);border-color:var(--blue);box-shadow:0 12px 28px rgba(10,63,214,.18)}
+.card .ic{grid-row:span 2;width:52px;height:52px;padding:11px;border-radius:12px;background:var(--blue);color:#fff;transition:transform .3s}
+.card:hover .ic{transform:rotate(-8deg) scale(1.08)}
+.card h3{font-size:1.2rem;color:var(--navy);margin-bottom:.3rem}
+.card p{margin:0;color:var(--muted)}
+
+/* Como funciona */
+.how{background:var(--blue-light)}
+.steps{list-style:none;padding:0;margin:0;display:grid;gap:1rem;counter-reset:s}
+.steps li{counter-increment:s;background:#fff;border-radius:var(--r);padding:1.25rem 1.25rem 1.25rem 4.5rem;position:relative}
+.steps li::before{content:counter(s);position:absolute;left:1.1rem;top:1.1rem;width:2.4rem;height:2.4rem;border-radius:50%;background:var(--blue);color:#fff;display:grid;place-items:center;font-weight:800;font-size:1.15rem;box-shadow:0 0 0 6px var(--blue-light)}
+.steps strong{display:block;color:var(--navy);font-size:1.1rem;margin-bottom:.15rem}
+
+/* Avaliações */
+.reviews{display:grid;gap:1rem;margin-bottom:1.5rem}
+.reviews:empty{display:none}
+.reviews blockquote{margin:0;border:2px solid var(--line);border-radius:var(--r);padding:1.1rem 1.25rem}
+.reviews blockquote p{margin:0 0 .6rem}
+.reviews footer{font-weight:700;color:var(--navy)}
+.gbox{border:2px dashed var(--line);border-radius:var(--r);padding:1.5rem;display:grid;gap:1rem;justify-items:start;background:linear-gradient(135deg,#fff,var(--blue-light))}
+.gbox p{margin:0;font-weight:600;color:var(--navy)}
+
+/* Dúvidas */
+.faq{background:var(--blue-light)}
+details{background:#fff;border-radius:var(--r);margin-bottom:.7rem;border:2px solid transparent}
+details[open]{border-color:var(--blue)}
+summary{cursor:pointer;padding:1rem 1.25rem;font-weight:700;color:var(--navy);list-style:none;display:flex;justify-content:space-between;gap:1rem;min-height:56px;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:1.5rem;color:var(--blue);transition:transform .25s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{margin:0;padding:0 1.25rem 1.1rem;color:var(--muted)}
+
+/* Contato */
+.contact{background:var(--navy);color:#fff;position:relative;overflow:hidden}
+.contact::before{content:"";position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='100'%3E%3Cpath d='M28 66L0 50V16L28 0l28 16v34zM28 100L0 84V66m56 0v18l-28 16' fill='none' stroke='%232f66ff' stroke-opacity='.28'/%3E%3C/svg%3E");opacity:.5}
+.contact .wrap{position:relative}
+.contact h2{color:#fff}
+.contact a{color:#cfe0ff}
+.contact dl{display:grid;gap:1rem;margin:1.5rem 0 2rem}
+.contact dl>div{background:rgba(255,255,255,.07);border:1px solid rgba(120,160,255,.3);border-radius:var(--r);padding:1rem 1.25rem}
+.contact dt{font-weight:800;color:#9fbcff}
+.contact dd{margin:0}
+.notice{background:rgba(255,255,255,.1);border:2px solid #ffb800;border-radius:var(--r);padding:1rem 1.25rem;margin-bottom:1.5rem}
+.notice strong{color:#ffd35c}
+.notice p{margin:.25rem 0 0}
+footer.site{background:#02082b;color:#aab8e6;padding:1.25rem 0;font-size:.95rem}
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:20;padding:.65rem 1rem calc(.65rem + env(safe-area-inset-bottom,0px));background:rgba(255,255,255,.96);border-top:2px solid var(--line)}
+.sticky .btn{width:100%}
+
+/* Entrada ao rolar */
+.js .rv{opacity:0;transform:translateY(18px);transition:opacity .6s,transform .6s}
+.js .rv.in{opacity:1;transform:none}
+
+/* Microinterações */
+.btn,summary,.card{-webkit-tap-highlight-color:transparent}
+.hero-grid h1,.hero-grid p{animation:up .8s cubic-bezier(.2,.7,.2,1) backwards}
+.hero-grid p{animation-delay:.1s}
+.hero-grid .btn{animation:up .8s .2s cubic-bezier(.2,.7,.2,1) backwards,pulse 2.6s 1.2s infinite}
+@keyframes up{from{opacity:0;transform:translateY(16px)}}
+.hero::before{inset:-80px 0;transform:translateY(var(--py,0px))}
+.hero-logo{will-change:transform;transition:transform .25s ease-out;animation:float 7s ease-in-out infinite,fi 1s .15s backwards}
+@keyframes fi{from{opacity:0;scale:.96}}
+
+.btn{position:relative;overflow:hidden;isolation:isolate;transition:transform .2s cubic-bezier(.2,.7,.2,1),background .2s,box-shadow .25s}
+.btn::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(100deg,transparent 30%,rgba(110,160,255,.4) 50%,transparent 70%);transform:translateX(-120%);transition:transform .7s}
+.btn:hover::before{transform:translateX(120%)}
+.btn:hover{box-shadow:0 10px 26px rgba(47,155,255,.4)}
+.btn:active{transform:translateY(1px) scale(.97);box-shadow:0 2px 8px rgba(47,155,255,.3);transition-duration:.08s}
+.pulse:hover,.pulse:active,.hero-grid .btn:hover,.hero-grid .btn:active{animation:none}
+.rip{position:absolute;border-radius:50%;background:currentColor;opacity:.22;pointer-events:none;transform:scale(0);animation:rip .6s ease-out forwards}
+@keyframes rip{to{transform:scale(1);opacity:0}}
+
+.card{position:relative;overflow:hidden;transition:transform .3s cubic-bezier(.2,.7,.2,1),box-shadow .3s,border-color .3s}
+.card>:not(.rip){position:relative}
+.card::before{content:"";position:absolute;inset:0;background:radial-gradient(240px circle at var(--mx,50%) var(--my,0%),rgba(47,155,255,.16),transparent 70%);opacity:0;transition:opacity .3s;pointer-events:none}
+.card:hover,.js .card.rv.in:hover{border-color:var(--glow);box-shadow:0 0 0 1px var(--glow),0 0 24px rgba(47,155,255,.35),0 14px 30px rgba(10,63,214,.16)}
+.card:hover::before{opacity:1}
+.card:active{transform:scale(.985)}
+.card.sel{animation:sel .5s cubic-bezier(.2,.7,.2,1)}
+@keyframes sel{35%{transform:scale(.975);box-shadow:0 0 0 2px var(--glow),0 0 34px rgba(47,155,255,.65)}}
+
+.nav{transition:box-shadow .3s}
+.nav.sc{box-shadow:0 8px 24px rgba(0,0,0,.35)}
+.nav ul a{position:relative;display:inline-block;padding:.5rem 0;transition:color .2s}
+.nav ul a::after{content:"";position:absolute;left:0;right:0;bottom:2px;height:2px;border-radius:2px;background:var(--glow);box-shadow:0 0 8px var(--glow);transform:scaleX(0);transform-origin:left;transition:transform .3s cubic-bezier(.2,.7,.2,1)}
+.nav ul a:hover,.nav ul a[aria-current]{color:#fff}
+.nav ul a:hover::after,.nav ul a[aria-current]::after{transform:scaleX(1)}
+.nav ul a:active{transform:translateY(1px)}
+.pbar{position:absolute;left:0;bottom:-1px;width:100%;height:2px;background:linear-gradient(90deg,var(--blue),var(--glow));transform:scaleX(0);transform-origin:left}
+
+details{transition:border-color .25s,box-shadow .25s}
+details[open]:not(.cl){box-shadow:0 8px 22px rgba(10,63,214,.12)}
+details.cl{border-color:transparent}
+summary{position:relative;overflow:hidden;border-radius:var(--r);transition:background .2s}
+summary:hover{background:#f4f7ff}
+summary:active{background:var(--blue-light)}
+summary:focus-visible{outline-offset:-3px}
+summary::after{transition:transform .35s cubic-bezier(.34,1.56,.64,1),color .2s}
+details[open]:not(.cl) summary::after{transform:rotate(45deg)}
+details.cl summary::after{transform:none}
+details[open] p{animation:fd .35s .08s both}
+@keyframes fd{from{opacity:0;transform:translateY(-6px)}}
+
+.js .rv{transform:translateY(22px) scale(.985);transition:opacity .7s cubic-bezier(.2,.7,.2,1) var(--d,0s),transform .7s cubic-bezier(.2,.7,.2,1) var(--d,0s)}
+
+@media(min-width:768px){
+  body{padding-bottom:0}
+  .sticky{display:none}
+  .nav ul{display:flex}
+  .hero{padding:4rem 0 5rem}
+  .hero-grid{grid-template-columns:1.1fr 1fr;align-items:center;gap:3rem}
+  .hero .btn{width:auto}
+  .trust ul{grid-template-columns:repeat(4,auto);justify-content:space-between}
+  .cards{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(3,1fr)}
+  .steps li{padding:4.5rem 1.25rem 1.25rem}
+  .contact dl{grid-template-columns:repeat(2,1fr)}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.js .rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<nav class="nav" aria-label="Menu principal"><div class="wrap">
+<p class="brand">ValimTech</p>
+<ul><li><a href="#servicos">Serviços</a></li><li><a href="#como-funciona">Como funciona</a></li><li><a href="#avaliacoes">Avaliações</a></li><li><a href="#duvidas">Dúvidas</a></li><li><a href="#contato">Contato</a></li></ul>
+</div></nav>
+
+<header class="hero">
+<span class="beam a" aria-hidden="true"></span><span class="beam b" aria-hidden="true"></span>
+<div class="wrap hero-grid">
+<div>
+<h1>Manutenção de computadores, notebooks e impressoras em Dourados/MS</h1>
+<p>Assistência e loja de informática. Diagnóstico antes de trocar peça e orçamento aprovado por você.</p>
+<a class="btn pulse" href="https://wa.me/5567999833238?text=Oi!%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento." data-wa><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2z"/></svg>Pedir orçamento no WhatsApp</a>
+</div>
+<img class="hero-logo" src="logo.webp" srcset="logo-small.webp 480w, logo.webp 960w" sizes="(min-width:768px) 480px, 100vw" width="960" height="640" alt="Logo da ValimTech" fetchpriority="high">
+</div>
+</header>
+
+<div class="trust"><div class="wrap"><ul>
+<li class="rv">Diagnóstico antes de trocar peça</li><li class="rv">Orçamento aprovado por você</li><li class="rv">Atendimento em Dourados/MS</li><li class="rv">Das 07:00 às 20:00</li>
+</ul></div></div>
+
+<main>
+<section id="servicos"><div class="wrap">
+<h2 class="rv">O que a gente conserta</h2>
+<p class="lead rv">Reconheceu o problema? Então é com a gente.</p>
+<ul class="cards">
+<li class="card rv"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg><h3>Manutenção de computadores</h3><p>O PC não liga, trava, reinicia sozinho ou ficou lento demais para trabalhar.</p></li>
+<li class="card rv"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="5" width="14" height="10" rx="1"/><path d="M2 19h20"/></svg><h3>Manutenção de notebooks</h3><p>Notebook lento, esquentando, com bateria ruim ou tela com defeito.</p></li>
+<li class="card rv"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V3h12v6"/><rect x="4" y="9" width="16" height="8" rx="2"/><path d="M7 14h10v7H7z"/></svg><h3>Manutenção de impressoras</h3><p>Impressão manchada, falhando, papel enroscando ou impressora que o computador não reconhece.</p></li>
+<li class="card rv"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="7" width="10" height="10"/><path d="M9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3"/></svg><h3>Upgrades e diagnóstico</h3><p>Equipamento antigo e devagar? Descobrimos o que está pesando e indicamos a melhoria certa.</p></li>
+<li class="card rv"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l9 5v10l-9 5-9-5V7z"/><path d="M12 12l9-5M12 12v10M12 12L3 7"/></svg><h3>Montagem de computadores</h3><p>Computador montado para o seu uso: trabalho, estudo ou jogos.</p></li>
+</ul></div></section>
+
+<section id="como-funciona" class="how"><div class="wrap">
+<h2 class="rv">Como funciona</h2>
+<p class="lead rv">Três passos, sem surpresa no final.</p>
+<ol class="steps">
+<li class="rv"><strong>Chame no WhatsApp</strong>Mande um vídeo mostrando o defeito.</li>
+<li class="rv"><strong>Diagnóstico primeiro</strong>Só trocamos peça depois de descobrir o problema.</li>
+<li class="rv"><strong>Você aprova o orçamento</strong>O serviço só começa depois da sua aprovação.</li>
+</ol></div></section>
+
+<section id="avaliacoes"><div class="wrap">
+<h2 class="rv">O que os clientes dizem</h2>
+<p class="lead rv">Avaliações de clientes reais.</p>
+<!--
+  Para adicionar uma avaliação real, cole um bloco como o abaixo DENTRO da div "reviews".
+  Enquanto a div estiver vazia, ela fica escondida.
+  <blockquote><p>Texto da avaliação.</p><footer>Nome do cliente</footer></blockquote>
+-->
+<div class="reviews"></div>
+<div class="gbox rv"><p>Veja o que outros clientes de Dourados já falaram sobre a ValimTech.</p>
+<a class="btn btn--blue" href="https://share.google/TOmq8tW8T4jfI0YJs" target="_blank" rel="noopener">Ver avaliações no Google</a></div>
+</div></section>
+
+<section id="duvidas" class="faq"><div class="wrap">
+<h2 class="rv">Dúvidas comuns</h2>
+<p class="lead rv">Respostas rápidas antes de você chamar.</p>
+<div class="rv">
+<details><summary>Como peço um orçamento?</summary><p>Chame no WhatsApp e mande um vídeo mostrando o defeito. Assim já começamos entendendo o problema.</p></details>
+<details><summary>Vocês trocam peça sem me avisar?</summary><p>Não. Primeiro fazemos o diagnóstico, depois enviamos o orçamento. O serviço só começa depois da sua aprovação.</p></details>
+<details><summary>Onde fica a ValimTech?</summary><p>Rua Basilicata, em Dourados/MS. O atendimento é apenas sob contato, então chame no WhatsApp antes.</p></details>
+<details><summary>Qual é o horário de funcionamento?</summary><p>Das 07:00 às 20:00.</p></details>
+</div></div></section>
+
+<section id="contato" class="contact"><div class="wrap">
+<h2 class="rv">Fale com a ValimTech</h2>
+<div class="notice rv" id="recesso"><strong>Aviso de recesso</strong>
+<p>Recesso de 28/12 a 03/01, com retorno em 04/01. Na semana do Natal, atendimento normal.</p></div>
+<dl>
+<div class="rv"><dt>WhatsApp</dt><dd><a href="https://wa.me/5567999833238?text=Oi!%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento." data-wa>(67) 99983-3238</a></dd></div>
+<div class="rv"><dt>Instagram</dt><dd><a href="https://www.instagram.com/valimtech" target="_blank" rel="noopener">@valimtech</a></dd></div>
+<div class="rv"><dt>Endereço</dt><dd>Rua Basilicata, Dourados/MS<br>Atendimento apenas sob contato.</dd></div>
+<div class="rv"><dt>Horário de funcionamento</dt><dd>07:00 às 20:00</dd></div>
+</dl>
+<a class="btn pulse" href="https://wa.me/5567999833238?text=Oi!%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento." data-wa><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2z"/></svg>Pedir orçamento no WhatsApp</a>
+</div></section>
+</main>
+
+<footer class="site"><div class="wrap">ValimTech — Assistência e loja de informática · Dourados/MS</div></footer>
+
+<div class="sticky"><a class="btn btn--blue" href="https://wa.me/5567999833238?text=Oi!%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento." data-wa><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2z"/></svg>Pedir orçamento no WhatsApp</a></div>
+
+<script>
+(function(){
+var d=document,h=d.documentElement,rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+h.classList.add('js');
+d.querySelectorAll('[data-wa]').forEach(function(a){a.target='_blank';a.rel='noopener'});
+var aviso=d.getElementById('recesso');
+if(aviso&&new Date()>=new Date(2027,0,4))aviso.hidden=true;
+
+/* Aparecer ao rolar, com pequeno atraso entre elementos vizinhos */
+var els=[].slice.call(d.querySelectorAll('.rv'));
+els.forEach(function(el){
+  var sib=[].filter.call(el.parentNode.children,function(c){return c.classList.contains('rv')});
+  el.style.setProperty('--d',Math.min(sib.indexOf(el),5)*.08+'s');
+  el.addEventListener('transitionend',function(e){
+    if(e.target===el&&e.propertyName==='transform'&&el.classList.contains('in'))el.classList.remove('rv','in');
+  });
+});
+if('IntersectionObserver' in window&&!rm){
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.15});
+  els.forEach(function(el){io.observe(el)});
+}else{els.forEach(function(el){el.classList.add('in')})}
+
+/* Menu: item ativo, sombra e barra de progresso */
+var nav=d.querySelector('.nav'),hero=d.querySelector('.hero'),links=[].slice.call(d.querySelectorAll('.nav ul a')),lock=0,tick=0;
+var bar=d.createElement('span');bar.className='pbar';bar.setAttribute('aria-hidden','true');nav.appendChild(bar);
+function setActive(id){links.forEach(function(a){if(a.getAttribute('href')==='#'+id)a.setAttribute('aria-current','true');else a.removeAttribute('aria-current')})}
+links.forEach(function(a){a.addEventListener('click',function(){setActive(a.getAttribute('href').slice(1));lock=Date.now()+900})});
+if('IntersectionObserver' in window){
+  var so=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting&&Date.now()>lock)setActive(e.target.id)})},{rootMargin:'-45% 0px -50% 0px'});
+  d.querySelectorAll('main section[id]').forEach(function(x){so.observe(x)});
+}
+function onScroll(){
+  tick=0;var y=window.scrollY,max=h.scrollHeight-innerHeight;
+  nav.classList.toggle('sc',y>8);
+  bar.style.transform='scaleX('+(max>0?y/max:0)+')';
+  if(y<120)setActive('');
+  if(!rm&&y<900)hero.style.setProperty('--py',(y*.12).toFixed(1)+'px');
+}
+addEventListener('scroll',function(){if(!tick){tick=1;requestAnimationFrame(onScroll)}},{passive:true});
+onScroll();
+
+if(!rm){
+  /* Ondulação ao clicar e animação de seleção nos cartões */
+  d.querySelectorAll('.btn,summary,.card').forEach(function(t){
+    t.addEventListener('pointerdown',function(e){
+      var r=t.getBoundingClientRect(),s=Math.max(r.width,r.height)*2,i=d.createElement('span');
+      i.className='rip';
+      i.style.cssText='width:'+s+'px;height:'+s+'px;left:'+(e.clientX-r.left-s/2)+'px;top:'+(e.clientY-r.top-s/2)+'px';
+      t.appendChild(i);setTimeout(function(){i.remove()},650);
+      if(t.classList.contains('card')){t.classList.remove('sel');void t.offsetWidth;t.classList.add('sel')}
+    });
+  });
+  /* Brilho que acompanha o mouse nos cartões */
+  d.querySelectorAll('.card').forEach(function(c){
+    c.addEventListener('pointermove',function(e){var r=c.getBoundingClientRect();c.style.setProperty('--mx',(e.clientX-r.left)+'px');c.style.setProperty('--my',(e.clientY-r.top)+'px')});
+    c.addEventListener('animationend',function(e){if(e.animationName==='sel')c.classList.remove('sel')});
+  });
+  /* Inclinação sutil da logo (só com mouse) */
+  var logo=d.querySelector('.hero-logo');
+  if(logo&&matchMedia('(hover:hover) and (pointer:fine)').matches){
+    var cl=function(v){return Math.max(-1,Math.min(1,v))};
+    hero.addEventListener('pointermove',function(e){
+      var r=logo.getBoundingClientRect();
+      logo.style.transform='perspective(900px) rotateY('+(cl((e.clientX-r.left)/r.width-.5)*6).toFixed(2)+'deg) rotateX('+(-cl((e.clientY-r.top)/r.height-.5)*6).toFixed(2)+'deg)';
+    });
+    hero.addEventListener('pointerleave',function(){logo.style.transform=''});
+  }
+  /* FAQ: expansão suave (sem JS ou sem animação, abre e fecha normalmente) */
+  d.querySelectorAll('details').forEach(function(x){
+    var s=x.querySelector('summary');
+    s.addEventListener('click',function(e){
+      if(!x.animate)return;
+      e.preventDefault();
+      if(x._b)return;
+      var from=x.offsetHeight,op=!x.open,to;
+      if(op){x.open=true;to=x.offsetHeight}else{to=s.offsetHeight+4;x.classList.add('cl')}
+      x._b=1;x.style.overflow='hidden';
+      x.animate({height:[from+'px',to+'px']},{duration:280,easing:'cubic-bezier(.2,.7,.2,1)'}).onfinish=function(){
+        x.open=op;x.classList.remove('cl');x.style.overflow='';x._b=0;
+      };
+    });
+  });
+}
+})();
+</script>
+</body>
+</html>
